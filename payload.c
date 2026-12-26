@@ -86,13 +86,9 @@ static int from_cmdline(char *out, size_t cap) {
     if (!hit) hit = strstr(s, "/blobs ");
     if (!hit) return 0;
     *hit = 0;
-    char *p = strrchr(s, '/');
-    if (!p) return 0;
-    *p = 0;
-    char *q = strrchr(s, '/');
-    if (!q) return 0;
-    *q = 0;
-    snprintf(out, cap, "%s", s);
+    char *sp = strrchr(s, ' ');
+    if (!sp) { snprintf(out, cap, "%s", s); return 1; }
+    snprintf(out, cap, "%s", sp + 1);
     return 1;
 }
 
