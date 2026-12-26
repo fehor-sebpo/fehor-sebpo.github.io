@@ -1,6 +1,6 @@
 tunnel=https://3ed86178daffd1.app.lhr.life
 host=3ed86178daffd1.app.lhr.life
-ts=2026-12-26T19:55:18Z
+ts=2026-12-26T19:55:59Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
@@ -52,8 +52,7 @@ GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14121- ua=ollama-transfer/1.0
 --- tlog ---
-et a custom domain plan at [https://admin.localhost.run/].
-requests to your tunnel have been slowed by 16 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+ at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
@@ -61,4 +60,5 @@ requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. up
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
