@@ -1,6 +1,6 @@
 tunnel=https://1a57420ae8a97f.app.lhr.life
 host=1a57420ae8a97f.app.lhr.life
-ts=2026-12-27T14:19:10Z
+ts=2026-12-27T14:19:51Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
@@ -92,8 +92,13 @@ GET /v2/x/y/blobs/../../../../../../../../mnt/build/lib/ollama/mlx_zzz/libmlxc r
 GET /v2/x/y/blobs/../../../../../../../../home/ollama/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/local/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../tmp/zz/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/ubuntu/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../opt/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../etc/zzx_probe range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/debian/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/ubuntu/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 --- tlog ---
-  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m
+  [0m[7m  [0m[7m  [0m[7m  [0m
 
 This domain periodically rotates to a new one.
 For a long-lived, stable domain, with priority bandwidth, get a custom domain plan at [https://admin.localhost.run/].
@@ -105,3 +110,4 @@ Almost out of burst: in about 1s 1a57420ae8a97f.app.lhr.life will be slowed. Pai
 1a57420ae8a97f.app.lhr.life is being slowed: delayed 2s so far. Paid plans get priority bandwidth: https://admin.localhost.run
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
