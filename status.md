@@ -1,6 +1,6 @@
 tunnel=https://1a57420ae8a97f.app.lhr.life
 host=1a57420ae8a97f.app.lhr.life
-ts=2026-12-27T14:25:21Z
+ts=2026-12-27T14:26:02Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
@@ -201,9 +201,13 @@ GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14336- ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14336- ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14120- ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14120- ua=ollama-transfer/1.0
 --- tlog ---
-admin.localhost.run) to unlock your bandwidth
-The free tier is busy, so 1a57420ae8a97f.app.lhr.life is being slowed: delayed 5m21s so far. Paid plans get priority bandwidth: https://admin.localhost.run
+ity bandwidth: https://admin.localhost.run
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 1a57420ae8a97f.app.lhr.life is bursting above the free tier: about 4s of burst left at this speed
 Burst running low on 1a57420ae8a97f.app.lhr.life: about 1s left. Paid plans get priority bandwidth: https://admin.localhost.run
@@ -213,3 +217,4 @@ requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. up
 requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 The free tier is busy, so 1a57420ae8a97f.app.lhr.life is being slowed: delayed 9m03s so far. Paid plans get priority bandwidth: https://admin.localhost.run
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
