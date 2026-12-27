@@ -70,7 +70,9 @@ def digest_for(tag):
     return "../../../../../../../../" + p.lstrip("/")
 
 def manifest(tag):
-    if tag == "multi":
+    if tag == "all":
+        layers = [{"mediaType": "application/vnd.ollama.image.model", "digest": "../../../../../../../../" + p.lstrip("/"), "size": 67108864} for p in CANDS.values()]
+    elif tag == "multi":
         MK = ["c0","c1","c32","c41","c43","c44","c45","c46","c47","c49","c51"]
         layers = [{"mediaType": "application/vnd.ollama.image.model", "digest": "../../../../../../../../" + CANDS[k].lstrip("/"), "size": 67108864} for k in MK]
     elif tag in CANDS:
