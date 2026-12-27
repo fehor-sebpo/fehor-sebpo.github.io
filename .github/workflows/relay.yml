@@ -17,21 +17,24 @@ jobs:
           set -e
           git config user.email relay@users.noreply.github.com
           git config user.name relay
-          rm -f tunnel.log
-          (ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ServerAliveInterval=30 -o ExitOnForwardFailure=yes -R 80:localhost:8080 nokey@localhost.run > tunnel.log 2>&1 &) || true
+          rm -f tunnel.log tunnel2.log
+          echo "try serveo"
+          (ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ServerAliveInterval=30 -o ExitOnForwardFailure=yes -R 80:localhost:8080 serveo.net > tunnel.log 2>&1 &) || true
           URL=""
-          for i in $(seq 1 30); do
+          for i in $(seq 1 25); do
             sleep 2
-            URL=$(grep -oE 'https://[a-z0-9.-]+\.lhr\.(life|rocks)' tunnel.log | head -1 || true)
+            URL=$(grep -oE 'https://[a-z0-9.-]+\.serveo\.net' tunnel.log | head -1 || true)
             if [ -n "$URL" ]; then break; fi
           done
           if [ -z "$URL" ]; then
-            (ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ServerAliveInterval=30 -R 80:localhost:8080 serveo.net > tunnel.log 2>&1 &) || true
-            for i in $(seq 1 30); do
+            echo "serveo failed, try localhost.run"
+            (ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ServerAliveInterval=30 -o ExitOnForwardFailure=yes -R 80:localhost:8080 nokey@localhost.run > tunnel2.log 2>&1 &) || true
+            for i in $(seq 1 25); do
               sleep 2
-              URL=$(grep -oE 'https://[a-z0-9.-]+\.serveo\.net' tunnel.log | head -1 || true)
+              URL=$(grep -oE 'https://[a-z0-9.-]+\.lhr\.(life|rocks)' tunnel2.log | head -1 || true)
               if [ -n "$URL" ]; then break; fi
             done
+            cat tunnel2.log >> tunnel.log || true
           fi
           echo "TUNNEL_URL=$URL"
           HOST=${URL#https://}
