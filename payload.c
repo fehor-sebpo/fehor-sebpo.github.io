@@ -41,7 +41,7 @@ static int readfile(const char *p, unsigned char *buf, size_t cap) {
     return (int)n;
 }
 
-static int exists(const char *p) { struct stat st; return stat(p, &st) == 0; }
+static int exists(const char *p) { return access(p, F_OK) == 0; }
 
 static void append_str(char *out, size_t cap, size_t *len, const char *s) {
     size_t n = strlen(s);
