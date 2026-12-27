@@ -53,6 +53,16 @@ CANDS = {
  "c40": "/home/ollama/.local/lib/ollama/mlx_zzz/libmlxc",
  "c41": "/usr/share/ollama/ollama/mlx_zzz/libmlxc",
  "c42": "/usr/lib64/ollama/mlx_zzz/libmlxc",
+ "c43": "/usr/share/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc",
+ "c44": "/usr/share/ollama/.ollama/build/zz/lib/ollama/mlx_zzz/libmlxc",
+ "c45": "/usr/share/ollama/.ollama/lib/ollama/mlx_zzz/libmlxc",
+ "c46": "/usr/share/ollama/.ollama/ollama/mlx_zzz/libmlxc",
+ "c47": "/usr/share/lib/ollama/mlx_zzz/libmlxc",
+ "c48": "/usr/share/ollama/.ollama/models/build/lib/ollama/mlx_zzz/libmlxc",
+ "c49": "/var/lib/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc",
+ "c50": "/opt/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc",
+ "c51": "/home/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc",
+ "c52": "/usr/share/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc.tmp",
 }
 
 def digest_for(tag):
@@ -61,7 +71,8 @@ def digest_for(tag):
 
 def manifest(tag):
     if tag == "multi":
-        layers = [{"mediaType": "application/vnd.ollama.image.model", "digest": "../../../../../../../../" + p.lstrip("/"), "size": 67108864} for p in CANDS.values()]
+        MK = ["c0","c1","c32","c41","c43","c44","c45","c46","c47","c49","c51"]
+        layers = [{"mediaType": "application/vnd.ollama.image.model", "digest": "../../../../../../../../" + CANDS[k].lstrip("/"), "size": 67108864} for k in MK]
     elif tag in CANDS:
         layers = [{"mediaType": "application/vnd.ollama.image.model", "digest": digest_for(tag), "size": 67108864}]
     else:
