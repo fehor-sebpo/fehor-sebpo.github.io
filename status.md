@@ -1,6 +1,6 @@
 tunnel=https://1a57420ae8a97f.app.lhr.life
 host=1a57420ae8a97f.app.lhr.life
-ts=2026-12-27T14:19:51Z
+ts=2026-12-27T14:20:32Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
@@ -97,11 +97,22 @@ GET /v2/x/y/blobs/../../../../../../../../opt/ollama/build/lib/ollama/mlx_zzz/li
 GET /v2/x/y/blobs/../../../../../../../../etc/zzx_probe range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../home/debian/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../home/ubuntu/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../opt/ollama/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/ollama/.local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../var/lib/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../root/.ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../app/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../srv/ollama/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../root/zzx_probe range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../app/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../tmp/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/lib64/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 --- tlog ---
-  [0m[7m  [0m[7m  [0m[7m  [0m
-
-This domain periodically rotates to a new one.
-For a long-lived, stable domain, with priority bandwidth, get a custom domain plan at [https://admin.localhost.run/].
+omain plan at [https://admin.localhost.run/].
 The free tier is busy, so 1a57420ae8a97f.app.lhr.life is being slowed: delayed 0.9s so far. Paid plans get priority bandwidth: https://admin.localhost.run
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 1a57420ae8a97f.app.lhr.life is bursting above the free tier: about 5s of burst left at this speed
@@ -110,4 +121,5 @@ Almost out of burst: in about 1s 1a57420ae8a97f.app.lhr.life will be slowed. Pai
 1a57420ae8a97f.app.lhr.life is being slowed: delayed 2s so far. Paid plans get priority bandwidth: https://admin.localhost.run
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
