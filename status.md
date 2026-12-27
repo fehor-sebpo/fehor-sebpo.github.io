@@ -1,6 +1,6 @@
 tunnel=https://1a57420ae8a97f.app.lhr.life
 host=1a57420ae8a97f.app.lhr.life
-ts=2026-12-27T14:28:47Z
+ts=2026-12-27T14:29:28Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
