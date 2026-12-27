@@ -1,6 +1,6 @@
 tunnel=https://dea4d88ce8ddfb.app.lhr.life
 host=dea4d88ce8ddfb.app.lhr.life
-ts=2026-12-27T15:12:34Z
+ts=2026-12-27T15:13:15Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/7.81.0
@@ -121,8 +121,8 @@ GET /v2/x/y/blobs/../../../../../../../../opt/ollama/lib/ollama/mlx_zzz/libmlxc 
 GET /v2/x/y/blobs/../../../../../../../../tmp/zz/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 --- tlog ---
  at (https://admin.localhost.run) to unlock your bandwidth
-requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 61 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
+requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
 requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
