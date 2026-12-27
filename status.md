@@ -1,12 +1,14 @@
 tunnel=https://c484268fd1039c.app.lhr.life
 host=c484268fd1039c.app.lhr.life
-ts=2026-12-27T15:38:07Z
+ts=2026-12-27T15:38:49Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/7.81.0
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/7.81.0
 GET /v2/x/y/manifests/latest range=None ua=curl/7.81.0
 GET /v2/x/y/manifests/c12 range=None ua=ollama/0.20.5 (amd64 linux) Go/go1.24.1
+GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
