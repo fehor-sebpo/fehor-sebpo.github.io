@@ -1,6 +1,6 @@
 tunnel=https://dea4d88ce8ddfb.app.lhr.life
 host=dea4d88ce8ddfb.app.lhr.life
-ts=2026-12-27T14:56:46Z
+ts=2026-12-27T14:57:28Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/7.81.0
@@ -60,8 +60,13 @@ GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/lib/ollama/mlx_zzz/li
 GET /v2/x/y/blobs/../../../../../../../../srv/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../app/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/.ollama/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/.ollama/models/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../app/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/local/bin/../lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../home/ollama/.ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../root/build/zz/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 --- tlog ---
-[0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m[7m  [0m
+[0m[7m  [0m[7m  [0m[7m  [0m
 
 This domain periodically rotates to a new one.
 For a long-lived, stable domain, with priority bandwidth, get a custom domain plan at [https://admin.localhost.run/].
@@ -73,3 +78,4 @@ dea4d88ce8ddfb.app.lhr.life is bursting above the free tier: about 6s of burst l
 Burst running low on dea4d88ce8ddfb.app.lhr.life: about 2s left. Paid plans get priority bandwidth: https://admin.localhost.run
 Almost out of burst: in about 0.0s dea4d88ce8ddfb.app.lhr.life will be slowed. Paid plans get priority bandwidth: https://admin.localhost.run
 dea4d88ce8ddfb.app.lhr.life is being slowed: delayed 2s so far. Paid plans get priority bandwidth: https://admin.localhost.run
+requests to your tunnel have been slowed by 60 seconds in the past 1 minutes. upgrade to a paid plan at (https://admin.localhost.run) to unlock your bandwidth
