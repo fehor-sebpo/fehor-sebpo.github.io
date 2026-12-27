@@ -1,6 +1,6 @@
 tunnel=https://1a57420ae8a97f.app.lhr.life
 host=1a57420ae8a97f.app.lhr.life
-ts=2026-12-27T14:24:40Z
+ts=2026-12-27T14:25:21Z
 selftest local=200 tunnel_blob=200 tunnel_manifest=200
 --- evlog ---
 GET /v2/x/y/blobs/../../../../../../../../usr/lib/ollama/mlx_zzz/libmlxc range=None ua=curl/8.18.0
@@ -193,6 +193,14 @@ GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/lib/ollama/mlx_zzz/li
 GET /v2/x/y/blobs/../../../../../../../../usr/local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../root/.local/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/ollama/mlx_zzz/libmlxc range=bytes=9096- ua=ollama-transfer/1.0
+GET /v2/x/y/manifests/c0 range=None ua=ollama/0.20.5 (amd64 linux) Go/go1.24.1
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=4941- ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14120- ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=bytes=14336- ua=ollama-transfer/1.0
+GET /v2/x/y/blobs/../../../../../../../../usr/share/ollama/build/lib/ollama/mlx_zzz/libmlxc range=None ua=ollama-transfer/1.0
 --- tlog ---
 admin.localhost.run) to unlock your bandwidth
 The free tier is busy, so 1a57420ae8a97f.app.lhr.life is being slowed: delayed 5m21s so far. Paid plans get priority bandwidth: https://admin.localhost.run
